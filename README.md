@@ -12,7 +12,7 @@ I built Jump Attack to work toward my first dunk. It tracks jump reach, identifi
 
 **Expo · React Native · TypeScript**
 
-[Try the app](https://minglu-prime.github.io/jump-attack/) · [Source code](https://github.com/minglu-prime/jump-attack)
+[Try the app](https://minglu-prime.github.io/jump-attack/) · [Source code](https://github.com/minglu-prime/jump-attack) · [Android installation guide](https://github.com/minglu-prime/jump-attack/blob/main/docs/android-install.md)
 
 ![Jump Attack demo showing the distance to the dunk target, jump reach history, and the current training session.](https://raw.githubusercontent.com/minglu-prime/jump-attack/main/docs/assets/showcase.en.png)
 
